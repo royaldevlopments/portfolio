@@ -1,23 +1,23 @@
-# Ahmer Shah — Software Engineer & Full-Stack Developer
+# Shaurya — Software Engineer & Full-Stack Developer
 
 ## About
 
-Ahmer Shah is a Software Engineering student pursuing a dual academic path — a 4-year Bachelor's in Software Engineering at HITMS (Nov 2024 – Dec 2028) and a 3-year Advanced Diploma in Software Engineering (ADSE) from Aptech Pakistan (Aug 2025 – Sep 2028). His goal is to become a Full-Stack Developer building high-performance, future-ready web and app solutions. He leverages AI-assisted tools (GitHub Copilot, Cursor AI, ChatGPT, Claude) to streamline development workflows.
+Shaurya is a Software Engineering student pursuing a dual academic path — a 4-year Bachelor's in Software Engineering at HITMS (Nov 2024 – Dec 2028) and a 3-year Advanced Diploma in Software Engineering (ADSE) from Aptech Pakistan (Aug 2025 – Sep 2028). His goal is to become a Full-Stack Developer building high-performance, future-ready web and app solutions. He leverages AI-assisted tools (GitHub Copilot, Cursor AI, ChatGPT, Claude) to streamline development workflows.
 
 ## Site
 
-https://ahmershah.dev
+https://royaldevlopments.dev
 
 ## Sections
 
-- [Home](https://ahmershah.dev/#home)
-- [About](https://ahmershah.dev/#about)
-- [Education](https://ahmershah.dev/#education)
-- [Skills](https://ahmershah.dev/#skills)
-- [Certificates](https://ahmershah.dev/#certificates)
-- [Projects](https://ahmershah.dev/#projects)
-- [Signal Hub](https://ahmershah.dev/#social)
-- [Contact](https://ahmershah.dev/#contact)
+- [Home](https://royaldevlopments.dev/#home)
+- [About](https://royaldevlopments.dev/#about)
+- [Education](https://royaldevlopments.dev/#education)
+- [Skills](https://royaldevlopments.dev/#skills)
+- [Certificates](https://royaldevlopments.dev/#certificates)
+- [Projects](https://royaldevlopments.dev/#projects)
+- [Signal Hub](https://royaldevlopments.dev/#social)
+- [Contact](https://royaldevlopments.dev/#contact)
 
 ## Education
 
@@ -43,20 +43,20 @@ https://ahmershah.dev
 ### Commerza — E-Commerce Store
 Full-stack e-commerce web application with storefront and admin dashboard. Includes product and order management, authentication, cart, order tracking, dynamic UI, and SEO optimization.
 - Stack: HTML5, CSS3, Bootstrap, JavaScript, jQuery, PHP, Laravel, MySQL, SEO
-- GitHub: https://github.com/ahmershahdev/commerza.git
-- Live: https://commerza.ahmershah.dev/
+- GitHub: https://github.com/royaldevlopments/commerza.git
+- Live: https://commerza.royaldevlopments.dev/
 
 ### Novio — Online Tech Courses Platform
 Frontend showcase with 30+ custom HTML pages simulating a premium online tech courses platform. Responsive layouts, interactive UI, and localStorage-based features.
 - Stack: HTML5, CSS3, Bootstrap, JavaScript, jQuery, SEO
-- GitHub: https://github.com/ahmershahdev/novio.git
-- Live: https://novio.ahmershah.dev/
+- GitHub: https://github.com/royaldevlopments/novio.git
+- Live: https://novio.royaldevlopments.dev/
 
 ### Auctions Table
 Single-page auction platform with live auction UI, real-time bidding simulation, smooth animations, and fully responsive design.
 - Stack: HTML5, CSS3, Bootstrap, JavaScript, jQuery, SEO
-- GitHub: https://github.com/ahmershahdev/auctions-table-onepage-frontend.git
-- Live: https://auctionstable.ahmershah.dev/
+- GitHub: https://github.com/royaldevlopments/auctions-table-onepage-frontend.git
+- Live: https://auctionstable.royaldevlopments.dev/
 
 ### WordPress Travel Website
 Travel agency system with booking system, destination guides, and travel packages.
@@ -65,25 +65,25 @@ Travel agency system with booking system, destination guides, and travel package
 ### Personal 3D Portfolio
 Portfolio featuring a real-time 3D background powered by Three.js with Blender GLTF models, interactive particle cursor, typewriter effect, animated orbit UI, Turn.js certificate flipbook, and advanced technical SEO.
 - Stack: HTML5, CSS3, Bootstrap, JavaScript, Three.js, jQuery, Lenis.js, SEO
-- GitHub: https://github.com/ahmershahdev/Portfolio.git
-- Live: https://ahmershah.dev/
+- GitHub: https://github.com/royaldevlopments/Portfolio.git
+- Live: https://royaldevlopments.dev/
 
 ## Contact & Social
 
-- Email: support@ahmershah.dev
-- Portfolio: https://ahmershah.dev
-- GitHub: https://github.com/ahmershahdev
-- LinkedIn: https://linkedin.com/in/syedahmershah
-- Twitter/X: https://twitter.com/ahmershah29
+- Email: royaldevlopments@gmail.com
+- Portfolio: https://royaldevlopments.dev
+- GitHub: https://github.com/royaldevlopments
+- LinkedIn: https://linkedin.com/in/syedroyaldevlopments
+- Twitter/X: https://twitter.com/royaldevlopments29
 - Google Business: https://g.page/r/CS9yn4Q_UhZ4EBM
-- YouTube: https://youtube.com/@ahmershahdev
-- Medium: https://medium.com/@syedahmershah
-- Dev.to: https://dev.to/syedahmershah
-- Hashnode: https://hashnode.com/@syedahmershah
-- LeetCode: https://leetcode.com/syedahmershah
-- HackerRank: https://hackerrank.com/profile/syedahmershah
-- Linktree: https://linktr.ee/syedahmershah
-- Beacons: https://beacons.ai/syedahmershah
+- YouTube: https://youtube.com/@royaldevlopments
+- Medium: https://medium.com/@syedroyaldevlopments
+- Dev.to: https://dev.to/syedroyaldevlopments
+- Hashnode: https://hashnode.com/@syedroyaldevlopments
+- LeetCode: https://leetcode.com/syedroyaldevlopments
+- HackerRank: https://hackerrank.com/profile/syedroyaldevlopments
+- Linktree: https://linktr.ee/syedroyaldevlopments
+- Beacons: https://beacons.ai/syedroyaldevlopments
 
 ## Resume
 
@@ -91,4 +91,4 @@ https://drive.google.com/file/d/1hkqKbb8kCnF2taKcAHZs5hW1Cz89HDOZ/view?usp=drive
 
 ## Quote
 
-"And I can fight only for something that I love, love only what I respect, and respect only what I at least know." — Ahmer Shah
+"And I can fight only for something that I love, love only what I respect, and respect only what I at least know." — Shaurya

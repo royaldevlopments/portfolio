@@ -1,5 +1,5 @@
 const QUOTES = [
-  "And I can fight only for something that I love, love only what I respect, and respect only what I at least know. — Ahmer Shah",
+  "And I can fight only for something that I love, love only what I respect, and respect only what I at least know. — Shaurya",
   "Anyone can deal with victory. Only the mighty can bear defeat.  ― Adolf Hitler",
   "Think Thousand times before taking a decision But - After taking decison never turn back even if you get Thousand difficulties! ― Adolf Hitler",
   "The victor will never be asked if he told the truth. -- Adolf Hitler",

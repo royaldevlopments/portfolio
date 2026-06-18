@@ -4,7 +4,7 @@ about: A clear and concise description of what the bug is. Explain what is not w
   and where it occurs.
 title: "[BUG] Short description of the issue"
 labels: bug, duplicate, enhancement, help wanted, invalid, question
-assignees: ahmershahdev
+assignees: royaldevlopments
 
 ---
 

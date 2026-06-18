@@ -1,13 +1,13 @@
-# Ahmer Shah
+# Shaurya
 
-Hey, I'm Ahmer—a full-stack developer obsessed with clean code, performance, and building things that actually work. This is my latest portfolio site, and I maintain it actively because, let's be honest, a dead portfolio is worse than no portfolio.
+Hey, I'm Shaurya—a full-stack developer obsessed with clean code, performance, and building things that actually work. This is my latest portfolio site, and I maintain it actively because, let's be honest, a dead portfolio is worse than no portfolio.
 
 ## What You'll Find Here
 
 **Live Sites**
 
-- Production: https://ahmershah.dev
-- Backup: https://ahmershahdev.github.io/Portfolio/
+- Production: https://royaldevlopments.dev
+- Backup: https://royaldevlopments.github.io/Portfolio/
 
 The site showcases my work, education, certifications, and ways to get in touch. It's built to be blazing fast, accessible, and doesn't require you to turn off animations to read the content.
 
@@ -54,7 +54,7 @@ The site showcases my work, education, certifications, and ways to get in touch.
 
 ```bash
 # Clone the repo
-git clone https://github.com/ahmershahdev/Portfolio.git
+git clone https://github.com/royaldevlopments/Portfolio.git
 cd Portfolio
 
 # Option 1: Use Python's built-in server
@@ -99,11 +99,11 @@ Then visit `http://localhost:8000`
 
 ## Contact
 
-- Email: support@ahmershah.dev
-- Website: https://ahmershah.dev
-- LinkedIn: https://linkedin.com/in/syedahmershah
-- GitHub: https://github.com/ahmershahdev
-- Twitter: https://twitter.com/ahmershah29
+- Email: royaldevlopments@gmail.com
+- Website: https://royaldevlopments.dev
+- LinkedIn: https://linkedin.com/in/syedroyaldevlopments
+- GitHub: https://github.com/royaldevlopments
+- Twitter: https://twitter.com/royaldevlopments29
 
 ## License
 

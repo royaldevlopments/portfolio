@@ -5,7 +5,7 @@ about: Providing a clear, structured way for contributors to suggest new feature
 title: "[FEATURE] Short description of the feature request Example: [FEATURE] Add
   dark mode toggle"
 labels: documentation, enhancement, feature
-assignees: ahmershahdev
+assignees: royaldevlopments
 
 ---
 

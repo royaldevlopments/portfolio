@@ -22,28 +22,28 @@
   console.log("%c" + NAME_ART, nameStyle);
 
   console.log(
-    "%cHey! 👋 I'm Ahmer Shah.\n\n" +
+    "%cHey! 👋 I'm Shaurya.\n\n" +
       "I'm a Full-Stack Developer and Software Engineering student passionate\n" +
       "about building clean, meaningful, and future-ready software.\n\n" +
       "This is my latest portfolio — go ahead and explore. Click around,\n" +
       "check out my projects, and see what I've been working on.\n\n" +
       "Found a bug or something that looks off? Please reach out right away —\n" +
-      "I genuinely appreciate every report. 📧  support@ahmershah.dev",
+      "I genuinely appreciate every report. 📧  royaldevlopments@gmail.com",
     msgStyle,
   );
 
   console.log(
-    "%c🌐  https://ahmershah.dev\n" +
-      "💼  https://linkedin.com/in/syedahmershah\n" +
-      "🐙  https://github.com/ahmershahdev\n" +
-      "🐦  https://twitter.com/ahmershah29\n" +
+    "%c🌐  https://royaldevlopments.dev\n" +
+      "💼  https://linkedin.com/in/syedroyaldevlopments\n" +
+      "🐙  https://github.com/royaldevlopments\n" +
+      "🐦  https://twitter.com/royaldevlopments29\n" +
       "💬  https://wa.me/923263186750\n" +
-      "📧  support@ahmershah.dev",
+      "📧  royaldevlopments@gmail.com",
     linkStyle,
   );
 
   console.log(
-    "%c© 2026 – Present  Ahmer Shah. All rights reserved.",
+    "%c© 2026 – Present  Shaurya. All rights reserved.",
     copyStyle,
   );
 })();
